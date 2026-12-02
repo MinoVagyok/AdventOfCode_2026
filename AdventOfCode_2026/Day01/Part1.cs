@@ -21,12 +21,9 @@ public static class Part1
         int second = 0;
         int third = 0;
 
-
         for (int id = 100; id < 1000; id++)
         {
             int count = frequencies[id];
-    
-
             if (count > frequencies[first])
             {
                 third = second;
