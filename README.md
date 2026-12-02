@@ -9,7 +9,7 @@ The primary goal is to solve each puzzle while focusing on algorithmic efficienc
 | Day | Part 1 | Part 2 | Solution |
 |---|---|---|---|
 | 01 | ⭐ | ⭐ | [Day 01](./AdventOfCode_2026/Day01) |
-| 02 | — | — | — |
+| 02 | ⭐ | ⭐ | [Day 02](./AdventOfCode_2026/Day02) |
 
 ## Project Structure
 
